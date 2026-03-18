@@ -1,0 +1,14 @@
+body,html{
+font-family: Arial, Helvetica, sans-serif;
+height: 100%;
+width: 100%;
+display: flex; /* posiciona lo que este dentro del contenedor */
+justify-content: center; /* justifica de izquierda a derecha */
+align-items: center;   /*justifica de arriba a abajo*/
+background: url(imagenes/fundoo.webp) center center; /*asignacion de imagen de fondo y centra a largo y ancho*/
+background-size: cover; /*ajusta la imagen al total de la pantalla*/
+}
+h1 {
+    color: #cee40c; /* asigna el color */
+    font-weight: 300; /* asigna el color */
+}
